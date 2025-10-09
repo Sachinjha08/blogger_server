@@ -13,7 +13,7 @@ const cookie = require("cookie-parser");
 const app = express();
 
 app.use(morgan("dev"));
-const allowedOrigin = process.env.CLIENT_ORIGIN || "http://localhost:5173";
+const allowedOrigin = "https://blogger-client-zgij.onrender.com";
 app.use(
   cors({
     origin: allowedOrigin,
