@@ -21,9 +21,10 @@ app.use(express.json());
 app.use(cookieParser());
 
 const allowedOrigins = [
-  process.env.CLIENT_ORIGIN || "https://blogger-client-zgij.onrender.com",
+  process.env.CLIENT_ORIGIN,
+  "https://blogger-client-mng9.onrender.com",
   "http://localhost:5173",
-];
+].filter(Boolean);
 
 app.use(
   cors({
