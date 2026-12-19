@@ -147,13 +147,6 @@ exports.getMyBlogController = async (req, res) => {
     const userId = req.userId;
     const blogs = await blogModel.find({ userId });
 
-    if (blogs.length === 0) {
-      return res.status(404).send({
-        message: "No blogs found for this user",
-        success: false,
-      });
-    }
-
     res.status(200).send({
       message: "Blogs fetched successfully",
       success: true,
